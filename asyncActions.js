@@ -62,7 +62,7 @@ const reducer = (state = initialState, action) => {
 
 const fetchUser = () => {
   return function (dispatch) {
-    azxios
+    axios
       .get("https://jsonplaceholder.typicode.com/users")
       .then((response) => {
         const users = response.data.map((user) => user.id)
